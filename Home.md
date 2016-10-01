@@ -2,7 +2,7 @@
 * Step 1: Open Terminal
 * Step 2: Type "# apt-get install libx11-dev libx11-dev:i386 libxtst-dev"
 * Step 3: Type "git clone https://github.com/McSwaggens/linux-csgo-external/"
-* Step 4: Type "linux-csgo-external/"
+* Step 4: Type "cd linux-csgo-external/"
 * Step 5: Type "cmake ."
 * Step 6: Type "make"
 * Step 7: Type "cd build/"
